@@ -1,6 +1,6 @@
 # other snapshots
 
-* [ffmpeg-67240ca-snapshot.tar.bz2 -- Nov 28](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-67240ca-snapshot.tar.bz2)
+* [ffmpeg-25bf077-snapshot.tar.bz2 -- Nov 27](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-25bf077-snapshot.tar.bz2)
 
 * [ffmpeg-329157f-snapshot.tar.bz2 -- Nov 22](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-329157f-snapshot.tar.bz2)
 
