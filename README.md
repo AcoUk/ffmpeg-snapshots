@@ -8,6 +8,8 @@
 #
 - ## 2026
 
+* [ffmpeg-6936ed9-snapshot.tar.bz2 -- Dec 13](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/ffmpeg-6936ed9-snapshot.tar.bz2)
+
 * [ffmpeg-67240ca-snapshot.tar.bz2 -- Nov 28](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/ffmpeg-67240ca-snapshot.tar.bz2)
 
 - ##### Version - 9.1.0 rel 20-11-2026  ▲
