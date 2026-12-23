@@ -1,6 +1,6 @@
 # other snapshots
 
-* [ffmpeg-e599b5a-snapshot.tar.bz2 -- Dec 23](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-e599b5a-snapshot.tar.bz2)
+* [ffmpeg-e599b5a-snapshot.tar.bz2 -- Dec 22](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-e599b5a-snapshot.tar.bz2)
 
 * [ffmpeg-25bf077-snapshot.tar.bz2 -- Nov 27](https://raw.githubusercontent.com/AcoUk/ffmpeg-snapshots/main/Files/9/other/ffmpeg-25bf077-snapshot.tar.bz2)
 
